@@ -1,0 +1,15 @@
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/bin/
+/dist/
+/04-worker-pool/workerpool
+
+# Editor swap files
+*.swp
+*.swo
+*~
